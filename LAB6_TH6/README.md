@@ -61,20 +61,4 @@ Tất cả lệnh chạy tại thư mục gốc của bài, dùng Python trong `
 | 06 (ngoại tuyến) | Tạo 3 bản tin CPU/RAM tại máy | `.\.venv\Scripts\python.exe .\monitor\monitor-bot-offline.py` |
 | Mở rộng | Giao diện Tkinter kiểm tra cổng | `.\.venv\Scripts\python.exe .\mo_rong\port_gui.py` |
 
-Ghi chú:
 
-- Bài 03, 04 và phần mở rộng cần `webserver-html.py` đang chạy ở một terminal khác.
-- Bài 05: chạy `icmp_listen.py` trước, rồi trong 30 giây chạy `ping -n 3 127.0.0.1` ở terminal khác.
-- Bài 02 chỉ chạy trên mạng riêng của mình.
-
-## Lưu ý về Bài 06
-
-Phần thông báo được thực hành ở **nhánh ngoại tuyến (Local)**: chỉ kiểm tra việc tạo bản tin CPU/RAM, **chưa kiểm chứng gửi và nhận tin thật qua Telegram**. Mã nguồn không chứa token hay Chat ID.
-
-## Minh chứng
-
-Ảnh chụp, tệp log và PCAP được lưu trong báo cáo `11DHTHMT_1150080001_DangDinhAn_LAB6.docx`, không nằm trong gói mã nguồn.
-
-## Không có trong gói nộp
-
-`.venv`, `__pycache__`, tệp `.pyc`, `.git`, tệp PCAP, tệp log, token và thông tin đăng nhập.
